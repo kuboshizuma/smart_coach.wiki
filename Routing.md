@@ -33,16 +33,16 @@ smart_coachの作成Routingの一覧。
 ## コーチページ
 |method|path|controller#action|contents|
 |:--:|:--|:--|:--:|
-|GET|/coaches/classes|coaches/classes#index|担当クラス一覧(コーチのマイページ)|
-|GET|/coaches/classes/:id|coaches/classes#show|担当クラス個別ページ|
-|GET|/coaches/classes/new|coaches/classes#new|新規クラス作成ページ|
-|POST|/coaches/classes|coaches/classes#create|新規クラス登録|
-|GET|/coaches/classes/:id/edit|coaches/classes#new|担当クラス編集ページ|
-|PATCH|/coaches/classes/:id|coaches/classes#update|担当クラス更新|
-|DELETE|/coaches/classes/:id|coaches/classes#destroy|担当クラス削除|
-|GET|/coaches/classes/:class_id/students|coaches/classes/students#index|ある担当クラスの生徒一覧ページ|
-|GET|/coaches/classes/:class_id/students/:id|coaches/classes/students#show|ある担当クラスの生徒個別ページ|
-|GET|/coaches/classes/:class_id/students/:id|coaches/classes/students/chat_messages#index|ある担当クラスの生徒とのやりとり|
+|GET|/coaches/lessons|coaches/lessons#index|担当クラス一覧(コーチのマイページ)|
+|GET|/coaches/lessons/:id|coaches/lessons#show|担当クラス個別ページ|
+|GET|/coaches/lessons/new|coaches/lessons#new|新規クラス作成ページ|
+|POST|/coaches/lessons|coaches/lessons#create|新規クラス登録|
+|GET|/coaches/lessons/:id/edit|coaches/lessons#new|担当クラス編集ページ|
+|PATCH|/coaches/lessons/:id|coaches/lessons#update|担当クラス更新|
+|DELETE|/coaches/lessons/:id|coaches/lessons#destroy|担当クラス削除|
+|GET|/coaches/lessons/:class_id/students|coaches/lessons/students#index|ある担当クラスの生徒一覧ページ|
+|GET|/coaches/lessons/:class_id/students/:id|coaches/lessons/students#show|ある担当クラスの生徒個別ページ|
+|GET|/coaches/lessons/:class_id/students/:id|coaches/lessons/students/chat_messages#index|ある担当クラスの生徒とのやりとり|
 
 # 生徒公開ページ
 
