@@ -1,0 +1,62 @@
+# 作成Routing一覧
+smart_coachの作成Routingの一覧。
+大きく以下の3つのパートに分かれる。
+
+- 一般公開ページ(誰でも見れる)
+- コーチ公開ページ(コーチしか見れない)
+- 生徒公開ページ(生徒しか見れない)
+
+# 一般公開ページ
+
+## トップページ
+|method|path|controller#action|contents|
+|:--:|:--|:--|:--:|
+|GET|/|top#index|トップページ|
+
+## ユーザー登録・ログイン
+|method|path|controller#action|contents|
+|:--:|:--|:--|:--:|
+|GET|/users/sign_up|devise/registrations#new|新規登録ページ|
+|GET|/users/sign_in|devise/sessions#new|ログインページ|
+
+## レッスンページ
+|method|path|controller#action|contents|
+|:--:|:--|:--|:--:|
+|GET|/lessons/:id|lessons#show|レッスン個別|
+|GET|/lessons/genres/:id|lessons/genres#index|ジャンル別一覧|
+|GET|/lessons/searches/:keyword|lessons/searches#index|検索結果一覧|
+|GET|/coaches|coaches#index|コーチ一覧|
+|GET|/coaches/:id|coaches#show|コーチ個別ページ|
+
+# コーチ公開ページ
+
+## コーチページ
+|method|path|controller#action|contents|
+|:--:|:--|:--|:--:|
+|GET|/coaches/classes|coaches/classes#index|担当クラス一覧(コーチのマイページ)|
+|GET|/coaches/classes/:id|coaches/classes#show|担当クラス個別ページ|
+|GET|/coaches/classes/new|coaches/classes#new|新規クラス作成ページ|
+|POST|/coaches/classes|coaches/classes#create|新規クラス登録|
+|GET|/coaches/classes/:id/edit|coaches/classes#new|担当クラス編集ページ|
+|PATCH|/coaches/classes/:id|coaches/classes#update|担当クラス更新|
+|DELETE|/coaches/classes/:id|coaches/classes#destroy|担当クラス削除|
+|GET|/coaches/classes/:class_id/students|coaches/classes/students#index|ある担当クラスの生徒一覧ページ|
+|GET|/coaches/classes/:class_id/students/:id|coaches/classes/students#show|ある担当クラスの生徒個別ページ|
+|GET|/coaches/classes/:class_id/students/:id|coaches/classes/students/chat_messages#index|ある担当クラスの生徒とのやりとり|
+
+# 生徒公開ページ
+
+## 生徒ページ
+|method|path|controller#action|contents|
+|:--:|:--|:--|:--:|
+|GET|/students/classes|students/classes#index|受講クラスの一覧(生徒のマイページ)|
+|GET|/students/classes/:id|students/classes#show|受講クラスの個別|
+|GET|/students/classes/new|students/classes#new|クラス受講登録ページ|
+|POST|/students/classes|students/classes#create|クラス受講登録|
+|GET|/students/classes/:id/edit|students/classes#edit|受講内容の更新ページ|
+|PATCH|/students/classes/:id|students/classes#update|受講内容の更新|
+|DELETE|/students/classes/:id|students/classes#destroy|受講の取りやめ|
+|GET|/students/classes/:id/chat_messages|students/classes/chat_message#index|ある受講クラスのコーチとのやりとり|
+
+
+
