@@ -11,18 +11,18 @@ smart_coachの作成Routingの一覧。
 ## トップページ
 |system|design|method|path|controller#action|contents|
 |:--:|:--:|:--:|:--|:--|:--:|
-|||GET|/|top#index|トップページ|
+|x||GET|/|top#index|トップページ|
 
 ## ユーザー登録・ログイン
 |system|design|method|path|controller#action|contents|
 |:--:|:--:|:--:|:--|:--|:--:|
-|||GET|/users/sign_up|devise/registrations#new|新規登録ページ|
-|||GET|/users/sign_in|devise/sessions#new|ログインページ|
+|x||GET|/users/sign_up|devise/registrations#new|新規登録ページ|
+|x||GET|/users/sign_in|devise/sessions#new|ログインページ|
 
 ## レッスンページ
 |system|design|method|path|controller#action|contents|
 |:--:|:--:|:--:|:--|:--|:--:|
-|||GET|/lessons/:id|lessons#show|レッスン個別|
+|x||GET|/lessons/:id|lessons#show|レッスン個別|
 |||GET|/lessons/genres/:id|lessons/genres#show|ジャンル別一覧|
 |||GET|/lessons/searches/:keyword|lessons/searches#show|検索結果一覧|
 |||GET|/coaches|coaches#index|コーチ一覧|
@@ -33,13 +33,13 @@ smart_coachの作成Routingの一覧。
 ## コーチページ
 |system|design|method|path|controller#action|contents|
 |:--:|:--:|:--:|:--|:--|:--:|
-|||GET|/coaches/lessons|coaches/lessons#index|担当クラス一覧(コーチのマイページ)|
-|||GET|/coaches/lessons/:id|coaches/lessons#show|担当クラス個別ページ|
-|||GET|/coaches/lessons/new|coaches/lessons#new|新規クラス作成ページ|
-|||POST|/coaches/lessons|coaches/lessons#create|新規クラス登録|
-|||GET|/coaches/lessons/:id/edit|coaches/lessons#new|担当クラス編集ページ|
-|||PATCH|/coaches/lessons/:id|coaches/lessons#update|担当クラス更新|
-|||DELETE|/coaches/lessons/:id|coaches/lessons#destroy|担当クラス削除|
+|x||GET|/coaches/lessons|coaches/lessons#index|担当クラス一覧(コーチのマイページ)|
+|x||GET|/coaches/lessons/:id|coaches/lessons#show|担当クラス個別ページ|
+|x||GET|/coaches/lessons/new|coaches/lessons#new|新規クラス作成ページ|
+|x|-|POST|/coaches/lessons|coaches/lessons#create|新規クラス登録|
+|x||GET|/coaches/lessons/:id/edit|coaches/lessons#new|担当クラス編集ページ|
+|x|-|PATCH|/coaches/lessons/:id|coaches/lessons#update|担当クラス更新|
+|x|-|DELETE|/coaches/lessons/:id|coaches/lessons#destroy|担当クラス削除|
 |||GET|/coaches/lessons/:lesson_id/students|coaches/students#index|ある担当クラスの生徒一覧ページ|
 |||GET|/coaches/lessons/:lesson_id/students/:id|coaches/students#show|ある担当クラスの生徒個別ページ|
 |||GET|/coaches/lessons/:lesson_id/students/:student_id/chat_messages|coaches/chat_messages#index|ある担当クラスの生徒とのやりとり|
@@ -49,10 +49,10 @@ smart_coachの作成Routingの一覧。
 ## 生徒ページ
 |system|design|method|path|controller#action|contents|
 |:--:|:--:|:--:|:--|:--|:--:|
-|||GET|/students/rooms|students/rooms#index|受講クラスの一覧(生徒のマイページ)|
-|||GET|/students/rooms/:id|students/rooms#show|受講クラスの個別|
-|||GET|/students/rooms/new|students/rooms#new|クラス受講登録ページ|
-|||POST|/students/rooms|students/rooms#create|クラス受講登録|
+|x||GET|/students/rooms|students/rooms#index|受講クラスの一覧(生徒のマイページ)|
+|x||GET|/students/rooms/:id|students/rooms#show|受講クラスの個別|
+|x||GET|/students/rooms/new|students/rooms#new|クラス受講登録ページ|
+|x|-|POST|/students/rooms|students/rooms#create|クラス受講登録|
 |-|-|GET|/students/rooms/:id/edit|students/rooms#edit|受講内容の更新ページ|
 |-|-|PATCH|/students/rooms/:id|students/rooms#update|受講内容の更新|
 |-|-|DELETE|/students/rooms/:id|students/rooms#destroy|受講の取りやめ|
