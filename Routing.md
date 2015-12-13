@@ -23,8 +23,8 @@ smart_coachの作成Routingの一覧。
 |system|design|method|path|controller#action|contents|
 |:--:|:--:|:--:|:--|:--|:--:|
 |||GET|/lessons/:id|lessons#show|レッスン個別|
-|||GET|/lessons/genres/:id|lessons/genres#index|ジャンル別一覧|
-|||GET|/lessons/searches/:keyword|lessons/searches#index|検索結果一覧|
+|||GET|/lessons/genres/:id|lessons/genres#show|ジャンル別一覧|
+|||GET|/lessons/searches/:keyword|lessons/searches#show|検索結果一覧|
 |||GET|/coaches|coaches#index|コーチ一覧|
 |||GET|/coaches/:id|coaches#show|コーチ個別ページ|
 
