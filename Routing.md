@@ -51,7 +51,6 @@ smart_coachの作成Routingの一覧。
 |:--:|:--:|:--:|:--|:--|:--:|
 |||GET|/students/rooms|students/rooms#index|受講クラスの一覧(生徒のマイページ)|
 |||GET|/students/rooms/:id|students/rooms#show|受講クラスの個別|
-|||GET|/students/rooms/new|students/rooms#new|クラス受講登録ページ|
 |||POST|/students/rooms|students/rooms#create|クラス受講登録|
 |||GET|/students/rooms/:id/edit|students/rooms#edit|受講内容の更新ページ|
 |||PATCH|/students/rooms/:id|students/rooms#update|受講内容の更新|
