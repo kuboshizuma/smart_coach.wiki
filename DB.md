@@ -40,8 +40,8 @@ deviseによるカラム以外。
 ### Room
 |Field|Type|
 |:--:|:--:|
-|start_date|datetime|
-|finish_date|datetime|
+|start_date|date|
+|finish_date|date|
 |student_id|int|
 |lesson_id|int|
 
