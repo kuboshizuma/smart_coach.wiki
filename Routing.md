@@ -42,7 +42,7 @@ smart_coachの作成Routingの一覧。
 |||DELETE|/coaches/lessons/:id|coaches/lessons#destroy|担当クラス削除|
 |||GET|/coaches/lessons/:lesson_id/students|coaches/students#index|ある担当クラスの生徒一覧ページ|
 |||GET|/coaches/lessons/:lesson_id/students/:id|coaches/students#show|ある担当クラスの生徒個別ページ|
-|||GET|/coaches/lessons/:lesson_id/students/:id/chat_messages|coaches/chat_messages#index|ある担当クラスの生徒とのやりとり|
+|||GET|/coaches/lessons/:lesson_id/students/:student_id/chat_messages|coaches/chat_messages#index|ある担当クラスの生徒とのやりとり|
 
 # 生徒公開ページ
 
@@ -56,7 +56,7 @@ smart_coachの作成Routingの一覧。
 |||GET|/students/classes/:id/edit|students/classes#edit|受講内容の更新ページ|
 |||PATCH|/students/classes/:id|students/classes#update|受講内容の更新|
 |||DELETE|/students/classes/:id|students/classes#destroy|受講の取りやめ|
-|||GET|/students/classes/:id/chat_messages|students/chat_message#index|ある受講クラスのコーチとのやりとり|
+|||GET|/students/classes/:class_id/chat_messages|students/chat_message#index|ある受講クラスのコーチとのやりとり|
 
 
 
