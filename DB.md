@@ -3,7 +3,7 @@
 - User
 - Lesson
 - Genre
-- Class
+- Room
 - Chat_message
 
 適宜追加する。
@@ -37,7 +37,7 @@ deviseによるカラム以外。
 |:--:|:--:|
 |name|varchar|
 
-### Class
+### Room
 |Field|Type|
 |:--:|:--:|
 |student_id|int|
@@ -47,6 +47,6 @@ deviseによるカラム以外。
 ### Chat_message
 |Field|Type|
 |:--:|:--:|
-|class_id|int|
+|room_id|int|
 |talker_id|int|
 |message|text|
