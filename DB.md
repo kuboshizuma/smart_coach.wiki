@@ -52,3 +52,4 @@ deviseによるカラム以外。
 |room_id|int|
 |talker_id|int|
 |message|text|
+|message_type|int|
