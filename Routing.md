@@ -40,8 +40,8 @@ smart_coachの作成Routingの一覧。
 |x||GET|/coaches/lessons/:id/edit|coaches/lessons#new|担当クラス編集ページ|
 |x|-|PATCH|/coaches/lessons/:id|coaches/lessons#update|担当クラス更新|
 |x|-|DELETE|/coaches/lessons/:id|coaches/lessons#destroy|担当クラス削除|
-|||GET|/coaches/lessons/:lesson_id/students|coaches/students#index|ある担当クラスの生徒一覧ページ|
-|||GET|/coaches/lessons/:lesson_id/students/:id|coaches/students#show|ある担当クラスの生徒個別ページ|
+|x||GET|/coaches/lessons/:lesson_id/students|coaches/students#index|ある担当クラスの生徒一覧ページ|
+|x||GET|/coaches/lessons/:lesson_id/students/:id|coaches/students#show|ある担当クラスの生徒個別ページ|
 |||GET|/coaches/lessons/:lesson_id/students/:student_id/chat_messages|coaches/chat_messages#index|ある担当クラスの生徒とのやりとり|
 
 # 生徒公開ページ
