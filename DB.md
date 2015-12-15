@@ -18,9 +18,8 @@ deviseによるカラム以外。
 
 |Field|Type|
 |:--:|:--:|
-|position|int|
+|user_type|int|
 |nickname|varchar|
-|age|int|
 |avatar|varchar|
 
 ### Lesson
