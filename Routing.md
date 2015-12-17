@@ -11,7 +11,7 @@ smart_coachの作成Routingの一覧。
 ## トップページ
 |system|design|method|path|controller#action|contents|
 |:--:|:--:|:--:|:--|:--|:--:|
-|x||GET|/|top#index|トップページ|
+|x|x|GET|/|top#index|トップページ|
 
 ## ユーザー登録・ログイン
 |system|design|method|path|controller#action|contents|
