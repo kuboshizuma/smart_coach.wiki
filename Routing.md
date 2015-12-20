@@ -16,8 +16,8 @@ smart_coachの作成Routingの一覧。
 ## ユーザー登録・ログイン
 |system|design|method|path|controller#action|contents|
 |:--:|:--:|:--:|:--|:--|:--:|
-|x||GET|/users/sign_up|devise/registrations#new|新規登録ページ|
-|x||GET|/users/sign_in|devise/sessions#new|ログインページ|
+|x|x|GET|/users/sign_up|devise/registrations#new|新規登録ページ|
+|x|x|GET|/users/sign_in|devise/sessions#new|ログインページ|
 
 ## レッスンページ
 |system|design|method|path|controller#action|contents|
@@ -35,7 +35,7 @@ smart_coachの作成Routingの一覧。
 |:--:|:--:|:--:|:--|:--|:--:|
 |x|x|GET|/coaches/lessons|coaches/lessons#index|担当クラス一覧(コーチのマイページ)|
 |x||GET|/coaches/lessons/:id|coaches/lessons#show|担当クラス個別ページ|
-|x||GET|/coaches/lessons/new|coaches/lessons#new|新規クラス作成ページ|
+|x|x|GET|/coaches/lessons/new|coaches/lessons#new|新規クラス作成ページ|
 |x|-|POST|/coaches/lessons|coaches/lessons#create|新規クラス登録|
 |x||GET|/coaches/lessons/:id/edit|coaches/lessons#new|担当クラス編集ページ|
 |x|-|PATCH|/coaches/lessons/:id|coaches/lessons#update|担当クラス更新|
@@ -51,7 +51,7 @@ smart_coachの作成Routingの一覧。
 ## 生徒ページ
 |system|design|method|path|controller#action|contents|
 |:--:|:--:|:--:|:--|:--|:--:|
-|x||GET|/students/rooms|students/rooms#index|受講クラスの一覧(生徒のマイページ)|
+|x|x|GET|/students/rooms|students/rooms#index|受講クラスの一覧(生徒のマイページ)|
 |x||GET|/students/rooms/:id|students/rooms#show|受講クラスの個別|
 |x||GET|/students/rooms/new|students/rooms#new|クラス受講登録ページ|
 |x|-|POST|/students/rooms|students/rooms#create|クラス受講登録|
