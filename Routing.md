@@ -33,14 +33,14 @@ smart_coachの作成Routingの一覧。
 ## コーチページ
 |system|design|method|path|controller#action|contents|
 |:--:|:--:|:--:|:--|:--|:--:|
-|x||GET|/coaches/lessons|coaches/lessons#index|担当クラス一覧(コーチのマイページ)|
+|x|x|GET|/coaches/lessons|coaches/lessons#index|担当クラス一覧(コーチのマイページ)|
 |x||GET|/coaches/lessons/:id|coaches/lessons#show|担当クラス個別ページ|
 |x||GET|/coaches/lessons/new|coaches/lessons#new|新規クラス作成ページ|
 |x|-|POST|/coaches/lessons|coaches/lessons#create|新規クラス登録|
 |x||GET|/coaches/lessons/:id/edit|coaches/lessons#new|担当クラス編集ページ|
 |x|-|PATCH|/coaches/lessons/:id|coaches/lessons#update|担当クラス更新|
 |x|-|DELETE|/coaches/lessons/:id|coaches/lessons#destroy|担当クラス削除|
-|x||GET|/coaches/lessons/:lesson_id/students|coaches/students#index|ある担当クラスの生徒一覧ページ|
+|x|x|GET|/coaches/lessons/:lesson_id/students|coaches/students#index|ある担当クラスの生徒一覧ページ|
 |x||GET|/coaches/lessons/:lesson_id/students/:id|coaches/students#show|ある担当クラスの生徒個別ページ|
 |x||GET|/coaches/lessons/:lesson_id/students/:student_id/chat_messages|coaches/chat_messages#index|ある担当クラスの生徒とのやりとり|
 |x|-|POST|/coaches/lessons/:lesson_id/students/:student_id/chat_messages|coaches/chat_messages#create|ある担当クラスの生徒とのメッセージの作成|
