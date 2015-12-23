@@ -21,12 +21,16 @@ deviseによるカラム以外。
 |user_type|int|
 |nickname|varchar|
 |avatar|varchar|
+|introduce|text|
+|age|int|
+|belong|varchar|
+|faecbook|varchar|
+|twitter|varchar|
 
 ### Lesson
 |Field|Type|
 |:--:|:--:|
 |title|varchar|
-|description|text|
 |thumbnail|varchar|
 |coach_id|int|
 |genre_id|int|
