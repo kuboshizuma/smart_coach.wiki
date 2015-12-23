@@ -30,6 +30,14 @@ deviseによるカラム以外。
 |thumbnail|varchar|
 |coach_id|int|
 |genre_id|int|
+|start_day|date|
+|finish_day|date|
+|shift_minutes|int|
+|student_sum|int|
+|desc-goal|text|
+|desc-who|text|
+|desc-what|text|
+|desc-other|text|
 
 ### Genre
 |Field|Type|
