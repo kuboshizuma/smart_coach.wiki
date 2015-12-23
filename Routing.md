@@ -34,10 +34,10 @@ smart_coachの作成Routingの一覧。
 |system|design|method|path|controller#action|contents|
 |:--:|:--:|:--:|:--|:--|:--:|
 |x|x|GET|/coaches/lessons|coaches/lessons#index|担当クラス一覧(コーチのマイページ)|
-|x||GET|/coaches/lessons/:id|coaches/lessons#show|担当クラス個別ページ|
+|x|x|GET|/coaches/lessons/:id|coaches/lessons#show|担当クラス個別ページ|
 |x|x|GET|/coaches/lessons/new|coaches/lessons#new|新規クラス作成ページ|
 |x|-|POST|/coaches/lessons|coaches/lessons#create|新規クラス登録|
-|x||GET|/coaches/lessons/:id/edit|coaches/lessons#new|担当クラス編集ページ|
+|x|x|GET|/coaches/lessons/:id/edit|coaches/lessons#new|担当クラス編集ページ|
 |x|-|PATCH|/coaches/lessons/:id|coaches/lessons#update|担当クラス更新|
 |x|-|DELETE|/coaches/lessons/:id|coaches/lessons#destroy|担当クラス削除|
 |x|x|GET|/coaches/lessons/:lesson_id/students|coaches/students#index|ある担当クラスの生徒一覧ページ|
@@ -52,7 +52,7 @@ smart_coachの作成Routingの一覧。
 |system|design|method|path|controller#action|contents|
 |:--:|:--:|:--:|:--|:--|:--:|
 |x|x|GET|/students/rooms|students/rooms#index|受講クラスの一覧(生徒のマイページ)|
-|x||GET|/students/rooms/:id|students/rooms#show|受講クラスの個別|
+|x|x|GET|/students/rooms/:id|students/rooms#show|受講クラスの個別|
 |x||GET|/students/rooms/new|students/rooms#new|クラス受講登録ページ|
 |x|-|POST|/students/rooms|students/rooms#create|クラス受講登録|
 |-|-|GET|/students/rooms/:id/edit|students/rooms#edit|受講内容の更新ページ|
