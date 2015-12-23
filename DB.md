@@ -35,7 +35,7 @@ deviseによるカラム以外。
 |coach_id|int|
 |genre_id|int|
 |start_day|date|
-|finish_day|date|
+|month|int|
 |shift_minutes|int|
 |student_sum|int|
 |desc-goal|text|
@@ -47,6 +47,7 @@ deviseによるカラム以外。
 |Field|Type|
 |:--:|:--:|
 |name|varchar|
+|color|varchar|
 
 ### Room
 |Field|Type|
